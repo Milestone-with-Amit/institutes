@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BHISHMAVRAT INSTITUE OF FOUNDATION STUDIES | Shaping Tomorrow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .slider-track { transition: transform 0.5s ease-in-out; }
+        .course-card:hover img { transform: scale(1.05); }
+        input:focus, textarea:focus { outline: none; border-color: #1e3a8a; ring: 2px; ring-color: #1e3a8a; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="bg-blue-900 p-2 rounded-lg mr-2">
+                        <i class="fas fa-graduation-cap text-white text-2xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold tracking-tight text-blue-900">BHISHMAVRAT INSTITUE OF FOUNDATION STUDIES</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center font-medium">
+                    <a href="#about" class="text-blue-900 hover:text-blue-600 transition">About</a>
+                    <a href="#courses" class="text-blue-900 hover:text-blue-600 transition">Courses</a>
+                    <a href="#news" class="text-blue-900 hover:text-blue-600 transition">News</a>
+                    <a href="#contact" class="text-blue-900 hover:text-blue-600 transition">Contact</a>
+                    <a href="#" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-2.5 rounded-full shadow-lg hover:shadow-amber-200 transition-all transform hover:-translate-y-0.5">
+                        <i class="fas fa-user-lock mr-2"></i>students Login
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-blue-900 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t py-4 px-6 space-y-4 shadow-xl">
+            <a href="#about" class="block text-blue-900 font-semibold">About</a>
+            <a href="#courses" class="block text-blue-900 font-semibold">Courses</a>
+            <a href="#news" class="block text-blue-900 font-semibold">News</a>
+            <a href="#contact" class="block text-blue-900 font-semibold">Contact</a>
+            <a href="#" class="block bg-amber-500 text-white text-center py-3 rounded-lg">students Login</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80" alt="Campus" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-r from-blue-900/90 to-blue-900/40"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20">
+            <div class="max-w-2xl text-white">
+                <span class="inline-block px-4 py-1 border border-amber-400 text-amber-400 rounded-full text-sm font-semibold mb-6 uppercase tracking-widest">Enrollment Open 2026</span>
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">Empowering Minds, <br><span class="text-amber-400">Defining Futures.</span></h1>
+                <p class="text-lg md:text-xl text-blue-50 mb-10 leading-relaxed">Join a global community of scholars and innovators. We provide the resources and mentorship you need to transform your passion into a profession.</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#courses" class="px-8 py-4 bg-white text-blue-900 font-bold rounded-lg hover:bg-amber-400 transition-colors text-center">Explore Courses</a>
+                    <a href="#about" class="px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-white hover:text-blue-900 transition-all text-center">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1541339907198-e08756ebafe3?auto=format&fit=crop&q=80" alt="Graduates" class="rounded-2xl shadow-2xl relative z-10">
+                        <div class="absolute -bottom-6 -right-6 w-64 h-64 bg-amber-400 rounded-2xl -z-0 hidden md:block"></div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-4xl font-bold text-blue-900 mb-6">A Legacy of Excellence for Over 50 Years</h2>
+                    <p class="text-slate-600 mb-6 text-lg leading-relaxed">Founded in 2026, BHISHMAVRAT INSTITUE OF FOUNDATION STUDIES has consistently been ranked among the top 1% of educational institutions globally. Our commitment to research-driven learning and industry partnership ensures our students graduate with more than just a degree—they graduate with a vision.</p>
+                    
+                    <div class="grid grid-cols-2 gap-8 mt-10">
+                        <div>
+                            <h4 class="text-4xl font-bold text-blue-900">15k+</h4>
+                            <p class="text-slate-500 font-medium">Alumni Worldwide</p>
+                        </div>
+                        <div>
+                            <h4 class="text-4xl font-bold text-blue-900">98%</h4>
+                            <p class="text-slate-500 font-medium">Employment Rate</p>
+                        </div>
+                        <div>
+                            <h4 class="text-4xl font-bold text-blue-900">120+</h4>
+                            <p class="text-slate-500 font-medium">Research Projects</p>
+                        </div>
+                        <div>
+                            <h4 class="text-4xl font-bold text-blue-900">45</h4>
+                            <p class="text-slate-500 font-medium">Global Partners</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid Section -->
+    <section id="courses" class="py-24 bg-slate-50">
+        <!-- (Keep previous courses content here) -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-blue-900 mb-4">World-Class Programs</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Discover our diverse range of undergraduate and postgraduate programs.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Course cards simplified for brevity -->
+                <div class="course-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80" class="w-full h-52 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-blue-900 mb-2">Faculty of Engineering</h3>
+                        <p class="text-slate-600 text-sm mb-4">Pioneering tomorrow's technology through rigorous research and development.</p>
+                        <a href="#" class="text-blue-600 font-bold text-sm">View Details →</a>
+                    </div>
+                </div>
+                <div class="course-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all">
+                    <img src="https://images.unsplash.com/photo-1454165833767-027ffea9e77b?auto=format&fit=crop&q=80" class="w-full h-52 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-blue-900 mb-2">School of Business</h3>
+                        <p class="text-slate-600 text-sm mb-4">Developing leaders who will navigate the complexities of global markets.</p>
+                        <a href="#" class="text-blue-600 font-bold text-sm">View Details →</a>
+                    </div>
+                </div>
+                <div class="course-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80" class="w-full h-52 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl text-blue-900 mb-2">Medical Sciences</h3>
+                        <p class="text-slate-600 text-sm mb-4">Combining compassion with cutting-edge medical training and simulation.</p>
+                        <a href="#" class="text-blue-600 font-bold text-sm">View Details →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Slider (Same as before) -->
+    <section id="news" class="py-24 bg-blue-900 overflow-hidden">
+        <!-- (Previous News Slider Content) -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-white mb-12">Latest News</h2>
+            <div id="sliderTrack" class="slider-track flex gap-6">
+                <div class="min-w-[300px] md:min-w-[400px] bg-white/10 backdrop-blur-md p-6 rounded-2xl text-white border border-white/10">
+                    <span class="text-amber-400 text-xs font-bold">EVENT</span>
+                    <h3 class="text-xl font-bold mt-2">Annual Science Fair 2026</h3>
+                    <p class="text-blue-100 text-sm mt-4">Showcasing the brightest innovations from our students...</p>
+                </div>
+                <div class="min-w-[300px] md:min-w-[400px] bg-white/10 backdrop-blur-md p-6 rounded-2xl text-white border border-white/10">
+                    <span class="text-amber-400 text-xs font-bold">RESEARCH</span>
+                    <h3 class="text-xl font-bold mt-2">New Solar Tech Patent</h3>
+                    <p class="text-blue-100 text-sm mt-4">Our engineering team has developed a new high-efficiency cell...</p>
+                </div>
+                <div class="min-w-[300px] md:min-w-[400px] bg-white/10 backdrop-blur-md p-6 rounded-2xl text-white border border-white/10">
+                    <span class="text-amber-400 text-xs font-bold">ADMISSIONS</span>
+                    <h3 class="text-xl font-bold mt-2">Fall Scholarship Program</h3>
+                    <p class="text-blue-100 text-sm mt-4">Applications now open for merit-based financial aid...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Contact Form -->
+                <div>
+                    <h2 class="text-4xl font-bold text-blue-900 mb-4">Get In Touch</h2>
+                    <p class="text-slate-600 mb-10">Have questions about admissions or our programs? Our team is here to help you every step of the way.</p>
+                    
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-2">Full Name</label>
+                                <input type="text" placeholder="John Doe" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-blue-900 transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-2">Email Address</label>
+                                <input type="email" placeholder="john@example.com" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-blue-900 transition">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Subject</label>
+                            <select class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-blue-900 transition">
+                                <option>Admissions Inquiry</option>
+                                <option>Course Information</option>
+                                <option>Campus Visit</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Message</label>
+                            <textarea rows="4" placeholder="How can we help you?" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-blue-900 transition"></textarea>
+                        </div>
+                        <button class="w-full bg-blue-900 text-white font-bold py-4 rounded-lg hover:bg-blue-800 transition shadow-lg">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info & Map -->
+                <div class="bg-slate-900 rounded-3xl p-8 md:p-12 text-white">
+                    <h3 class="text-2xl font-bold mb-8">Contact Information</h3>
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-3 rounded-lg mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Our Campus</h4>
+                                <p class="text-blue-200 text-sm">123 University Drive, Academic City,<br>State 56789, Country</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-3 rounded-lg mr-4">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Call Us</h4>
+                                <p class="text-blue-200 text-sm">+1 (234) 567-890</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-800 p-3 rounded-lg mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Email Us</h4>
+                                <p class="text-blue-200 text-sm">admissions@BIFS.edu</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Decorative Element -->
+                    <div class="mt-12 p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h4 class="font-bold mb-2">Admissions Office Hours</h4>
+                        <p class="text-sm text-blue-200">Monday - Friday: 9:00 AM - 5:00 PM</p>
+                        <p class="text-sm text-blue-200">Saturday: 10:00 AM - 2:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="flex justify-center items-center mb-8">
+                <i class="fas fa-graduation-cap text-amber-400 text-3xl mr-3"></i>
+                <span class="text-2xl font-bold">BHISHMAVRAT INSTITUE OF FOUNDATION STUDIES</span>
+            </div>
+            <p class="text-slate-500">&copy; 2026 BHISHMAVRAT INSTITUE OF FOUNDATION STUDIES. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+        // Close menu when clicking link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => menu.classList.add('hidden'));
+        });
+    </script>
+</body>
+</html>
